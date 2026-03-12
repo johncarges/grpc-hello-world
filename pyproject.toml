@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grpc-hello-world"
+version = "0.0.0"
+requires-python = ">=3.12"
+
+[tool.setuptools]
+packages = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "ruff",
+    "mypy",
+    "grpc-stubs",
+]
+
+[tool.ruff]
+line-length = 100
+exclude = ["**/api/generated/**"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]  # pycodestyle errors, pyflakes, isort
+
+[tool.mypy]
+python_version = "3.12"
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = [
+    "greeter_service/src",
+    "dashboard_service/src",
+    "grpc_utils/src",
+]

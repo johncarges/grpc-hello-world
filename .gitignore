@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Package build artifacts
+**/*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# pyenv local version file
+.python-version
+
+# Test and lint caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Generated protobuf files
+# These are committed so developers don't need to run `make generate` after cloning.
+# Uncomment the lines below if your team prefers to generate them in CI instead.
+# **/api/generated/hello_pb2.py
+# **/api/generated/hello_pb2_grpc.py

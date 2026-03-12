@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dashboard_service"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "grpc_utils",
+    "greeter_service",
+    "grpcio>=1.62.0",
+]
